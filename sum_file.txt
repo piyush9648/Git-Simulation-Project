@@ -3,10 +3,4 @@ def main():
   b=2
   return a+b
 
-def sum_anshu():
-    a = 5
-    b = 10
-    result = a + b
-    print(result)
-    return result
-
+  bebdhjewbfjewbjfddwbejbvbhfb4hbrf4brf44b
